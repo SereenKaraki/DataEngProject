@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 df = pd.read_json(r"C:\Users\Surface\Downloads\clean_countries_data.json")
-#converts the json fiel into a pandas df 
+#converts the json file into a pandas df 
 
 # 1. Compare the populations of the 10 most populated countries and territories.
 # A bar chart allows direct comparison of population across countries.
